@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran Qurban - Masjid Nurul Kautsar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Halaman 1: Landing Page -->
+    <div id="page1" class="page active">
+        <div class="container">
+            <div class="logo-section">
+                <!-- Uncomment jika ada logo -->
+                <!-- <img src="logo.png" alt="Logo Panitia" class="logo"> -->
+                <div class="logo-placeholder">🕌</div>
+            </div>
+            
+            <h1 class="main-title">Panitia Pelaksana Idul Adha</h1>
+            <h2 class="subtitle">Masjid Nurul Kautsar 1447 H</h2>
+            
+            <div class="quote-box">
+                <div class="quote-icon">📖</div>
+                <p class="quote-text">
+                    "Dan bagi setiap umat telah Kami syariatkan penyembelihan (qurban) 
+                    supaya mereka menyebut nama Allah terhadap hewan ternak yang telah 
+                    dirizikikan kepada mereka."
+                </p>
+                <p class="quote-source">- QS. Al-Hajj: 34</p>
+            </div>
+
+            <div class="info-cards">
+                <div class="info-card">
+                    <span class="card-icon">🐄</span>
+                    <h3>Qurban Sapi</h3>
+                    <p>1 Ekor untuk 7 Orang</p>
+                </div>
+                <div class="info-card">
+                    <span class="card-icon">💰</span>
+                    <h3>Rp 2.050.000</h3>
+                    <p>Per Orang (All-in)</p>
+                </div>
+                <div class="info-card">
+                    <span class="card-icon">📱</span>
+                    <h3>Daftar Online</h3>
+                    <p>Mudah & Cepat</p>
+                </div>
+            </div>
+
+            <div class="benefits">
+                <h3>Mengapa Berkurban?</h3>
+                <ul>
+                    <li>✅ Menjalankan sunnah Nabi Ibrahim AS</li>
+                    <li>✅ Menyucikan harta dan jiwa</li>
+                    <li>✅ Berbagi kebahagiaan dengan sesama</li>
+                    <li>✅ Meraih pahala yang besar di sisi Allah SWT</li>
+                </ul>
+            </div>
+
+            <button class="btn-primary" onclick="goToPage(2)">
+                Lihat Akad Qurban
+            </button>
+        </div>
+    </div>
+
+    <!-- Halaman 2: Akad & Informasi -->
+    <div id="page2" class="page">
+        <div class="container">
+            <div class="back-btn" onclick="goToPage(1)">← Kembali</div>
+            
+            <div class="verse-header">
+                <div class="quote-icon">🌙</div>
+                <p class="verse-text">
+                    "Sesungguhnya bukanlah darah dan daging qurban itu yang sampai 
+                    pada Rabb-mu, tapi ketaqwaanmu lah."
+                </p>
+                <p class="verse-source">- QS. Al-Hajj: 37</p>
+            </div>
+
+            <div class="akad-section">
+                <h2 class="section-title">AKAD PENDAFTARAN QURBAN</h2>
+                
+                <div class="akad-content">
+                    <div class="akad-item">
+                        <span class="akad-number">1</span>
+                        <p><strong>Bismillahirrahmaanirrahiim.</strong></p>
+                    </div>
+                    
+                    <div class="akad-item">
+                        <span class="akad-number">2</span>
+                        <p>Harga pendaftaran hewan qurban sapi per orang sebesar <strong>Rp 2.050.000</strong>. Biaya pendaftaran tersebut sudah termasuk biaya admin dan operasional.</p>
+                    </div>
+                    
+                    <div class="akad-item">
+                        <span class="akad-number">3</span>
+                        <p>Apabila ada kelebihan dana setelah dikeluarkan untuk keperluan admin dan operasional, apakah pihak pendaftar bersedia mengikhlaskan untuk dikelola oleh panitia?</p>
+                    </div>
+                    
+                    <div class="akad-item">
+                        <span class="akad-number">4</span>
+                        <p>Akad dapat diterima apabila kedua belah pihak sepakat/setuju dari hal di atas.</p>
+                    </div>
+                </div>
+
+                <div class="agreement-box">
+                    <input type="checkbox" id="agreeCheckbox">
+                    <label for="agreeCheckbox">
+                        Saya telah membaca dan menyetujui akad pendaftaran qurban di atas
+                    </label>
+                </div>
+            </div>
+
+            <button class="btn-primary" id="btnDaftar" onclick="checkAgreement()" disabled>
+                Daftar Qurban Sekarang!
+            </button>
+        </div>
+    </div>
+
+    <!-- Halaman 3: Form Pendaftaran -->
+    <div id="page3" class="page">
+        <div class="container">
+            <div class="back-btn" onclick="goToPage(2)">← Kembali</div>
+            
+            <h2 class="section-title">FORMULIR PENDAFTARAN</h2>
+            
+            <form id="formQurban" class="form-qurban">
+                <div class="form-group">
+                    <label for="nama">Nama Lengkap <span class="required">*</span></label>
+                    <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="alamat">Alamat <span class="required">*</span></label>
+                    <textarea id="alamat" name="alamat" rows="3" placeholder="Masukkan alamat lengkap" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="nohp">Nomor HP <span class="required">*</span></label>
+                    <input type="tel" id="nohp" name="nohp" placeholder="08xxxxxxxxxx" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Metode Pembayaran <span class="required">*</span></label>
+                    
+                    <div class="payment-options">
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="qris" id="paymentQris">
+                            <div class="payment-card">
+                                <span class="payment-icon">📱</span>
+                                <div>
+                                    <strong>QRIS</strong>
+                                    <p>Scan & Bayar Langsung</p>
+                                </div>
+                            </div>
+                        </label>
+
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="cash" id="paymentCash">
+                            <div class="payment-card">
+                                <span class="payment-icon">💵</span>
+                                <div>
+                                    <strong>Cash (Tunai)</strong>
+                                    <p>Datang ke Masjid</p>
+                                </div>
+                            </div>
+                        </label>
+                    </div>
+
+                    <div id="qrisSection" class="qris-section" style="display: none;">
+                        <div class="qris-container">
+                            <h4>Scan QRIS untuk Pembayaran</h4>
+                            <div class="qris-box">
+                                <!-- Ganti dengan QR Code QRIS kamu -->
+                                <img src="qris.png" alt="QRIS Code" class="qris-image" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22200%22%3E%3Crect fill=%22%23e5e7eb%22 width=%22200%22 height=%22200%22/%3E%3Ctext x=%2250%25%22 y=%2250%25%22 dominant-baseline=%22middle%22 text-anchor=%22middle%22 fill=%22%23666%22 font-size=%2214%22%3ELetakkan qris.png%3C/text%3E%3C/svg%3E'">
+                            </div>
+                            <p class="qris-amount">Nominal: <strong>Rp 2.050.000</strong></p>
+                            <p class="qris-note">⚠️ Pastikan nominal transfer sesuai</p>
+                        </div>
+                    </div>
+
+                    <div id="cashInfo" class="info-box" style="display: none;">
+                        <span class="info-icon">ℹ️</span>
+                        <p><strong>Pembayaran Cash:</strong> Silakan datang langsung ke Masjid Nurul Kautsar dan temui bagian pendaftaran qurban. Bawa data diri yang sudah Anda isi.</p>
+                    </div>
+                </div>
+
+                <button type="button" class="btn-primary" onclick="confirmSubmit()">
+                    Konfirmasi Data dan Pembayaran
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Halaman 4: Konfirmasi Berhasil -->
+    <div id="page4" class="page">
+        <div class="container success-container">
+            <div class="success-icon">✅</div>
+            <h2 class="success-title">Pendaftaran Berhasil!</h2>
+            
+            <div class="success-message">
+                <p class="success-main">
+                    <strong>Jazaakumullahu Khairan Katsiran</strong> kepada seluruh peserta qurban 
+                    yang telah mempercayakan pelaksanaan ibadah qurbannya kepada 
+                    <strong>Panitia Qurban Masjid Nurul Kautsar</strong>.
+                </p>
+                
+                <div class="success-details">
+                    <p>📋 Data pendaftaran Anda telah tersimpan</p>
+                    <p id="paymentStatus"></p>
+                </div>
+
+                <div class="quote-box small">
+                    <p class="quote-text">
+                        "Barangsiapa yang berbuat kebaikan sebesar atom, 
+                        niscaya dia akan melihat (balasan)nya."
+                    </p>
+                    <p class="quote-source">- QS. Az-Zalzalah: 7</p>
+                </div>
+
+                <div class="next-steps">
+                    <h3>Langkah Selanjutnya:</h3>
+                    <ul>
+                        <li>✅ Simpan bukti pendaftaran ini</li>
+                        <li>✅ Panitia akan mengkonfirmasi via WhatsApp</li>
+                        <li>✅ Pantau informasi pelaksanaan qurban</li>
+                        <li id="cashStep" style="display: none;">✅ Segera lakukan pembayaran cash ke masjid</li>
+                    </ul>
+                </div>
+            </div>
+
+            <button class="btn-secondary" onclick="goToPage(1)">
+                Kembali ke Beranda
+            </button>
+        </div>
+    </div>
+
+    <!-- Modal Konfirmasi -->
+    <div id="confirmModal" class="modal">
+        <div class="modal-content">
+            <h3>Konfirmasi Pendaftaran</h3>
+            <p>Apakah Anda yakin sudah mengisi data diri tersebut dan memilih metode pembayaran dengan benar?</p>
+            <div class="modal-buttons">
+                <button class="btn-cancel" onclick="closeModal()">Cancel</button>
+                <button class="btn-confirm" onclick="submitForm()">Ya, Saya Yakin</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
