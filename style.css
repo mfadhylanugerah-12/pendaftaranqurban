@@ -83,7 +83,7 @@ body::before {
 /* Typography */
 .main-title {
     text-align: center;
-    font-size: 2rem;
+    font-size: 2rem;            /* ukuran judul utama (tetap paling besar) */
     font-weight: 700;
     color: #0d9488;
     margin-bottom: 5px;
@@ -93,26 +93,34 @@ body::before {
 
 .subtitle {
     text-align: center;
-    font-size: 1.3rem;
+    font-size: 1.5rem;          /* sedikit lebih besar dari sebelumnya (1.3 -> 1.5) */
     font-weight: 600;
     color: #f59e0b;
     margin-bottom: 5px;
 }
 
+/* Alamat sekretariat – sekarang lebih terbaca */
 .address {
     text-align: center;
-    font-size: 0.9rem;
-    font-weight: 400;
-    color: #5eead4;
-    background: rgba(13, 148, 136, 0.1);
+    font-size: 1rem;            /* lebih besar dari sebelumnya (0.9rem) */
+    font-weight: 500;           /* agak tebal */
+    color: #0d9488;             /* warna teal gelap, kontras */
+    background: rgba(255, 255, 255, 0.8); /* latar semi transparan */
+    backdrop-filter: blur(3px); /* efek blur modern */
     display: inline-block;
-    padding: 5px 20px;
-    border-radius: 20px;
-    margin: 0 auto 20px;
-    border: 1px dashed #f59e0b;
+    padding: 8px 25px;
+    border-radius: 30px;
+    margin: 10px auto 20px;     /* jarak atas ditambah */
+    border: 1px solid #0d9488;  /* border tegas */
     display: table;
     margin-left: auto;
     margin-right: auto;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* Class baru agar "1447 H" tidak patah */
+.text-nowrap {
+    white-space: nowrap;
 }
 
 .section-title {
@@ -820,7 +828,7 @@ body::before {
         font-size: 1.4rem;
     }
     .subtitle {
-        font-size: 1rem;
+        font-size: 1.1rem;
     }
     .section-title {
         font-size: 1.3rem;
